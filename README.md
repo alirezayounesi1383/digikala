@@ -4,27 +4,23 @@ A Responsive E-commerce Homepage
 
 A frontend recreation of Digikala's homepage, built with modern web technologies.
 
-<br>"HTML5" (https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-"CSS3" (https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-"JavaScript" (https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-"Bootstrap" (https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
-"Sass" (https://img.shields.io/badge/Sass-CC6699?style=flat-square&logo=sass&logoColor=white)
-
-<br>"Live Demo" (YOUR_LIVE_DEMO_LINK) · "Source Code" (https://github.com/alirezayounesi1383/digikala)
-
-</div>---
+<p align="center">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+  
+</p>
 
 Preview
+<p align="center">
+  <a href="YOUR_LIVE_DEMO_LINK">Live Demo</a>
+  |
+  <a href="https://github.com/alirezayounesi1383/digikala">Source Code</a>
+</p>
 
-<div align="center">Desktop
 
-"Desktop Preview" (screenshots/desktop.png)
+---
 
-Mobile
-
-"Mobile Preview" (screenshots/mobile.png)
-
-</div>---
 
 Features
 
@@ -42,8 +38,7 @@ Built With
 - HTML5 — Semantic page structure
 - CSS3 — Layouts, styling and responsive design
 - JavaScript — DOM manipulation and interactions
-- Bootstrap — Responsive UI utilities
-- Sass — CSS organization
+- axios — restful api
 - Swiper.js — Interactive sliders
 
 ---
@@ -59,16 +54,7 @@ What I Learned
 
 ---
 
-Project Structure
 
-digikala/
-├── css/
-├── js/
-├── images/
-├── index.html
-└── README.md
-
----
 
 <div align="center">About This Project
 
