@@ -13,7 +13,7 @@ A frontend recreation of Digikala's homepage, built with modern web technologies
 
 Preview
 <p align="center">
-  <a href="YOUR_LIVE_DEMO_LINK">Live Demo</a>
+  <a href="https://alirezayounesi1383.github.io/digikala/">Live Demo</a>
   |
   <a href="https://github.com/alirezayounesi1383/digikala">Source Code</a>
 </p>
